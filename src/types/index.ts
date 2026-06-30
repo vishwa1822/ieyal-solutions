@@ -1,0 +1,89 @@
+export interface NavLink {
+  label: string
+  path: string
+}
+
+export interface SocialLink {
+  label: string
+  url: string
+  icon: 'linkedin' | 'twitter' | 'facebook' | 'instagram' | 'github'
+}
+
+export interface ServiceItem {
+  id: string
+  title: string
+  description: string
+  icon: string
+  problem?: string
+  solution?: string
+  businessValue?: string
+  process?: string[]
+  technologies?: string[]
+}
+
+export interface ProductItem {
+  id: string
+  title: string
+  description: string
+  category: string
+  overview?: string
+  features?: string[]
+  benefits?: string[]
+  targetAudience?: string
+  roadmap?: string[]
+  isComingSoon?: boolean
+}
+
+export interface StatItem {
+  id: string
+  label: string
+  value: number
+  suffix?: string
+}
+
+export interface TestimonialItem {
+  id: string
+  name: string
+  role: string
+  company: string
+  quote: string
+}
+
+export interface PortfolioItem {
+  id: string
+  title: string
+  category: string
+  description: string
+  client?: string
+  challenge?: string
+  solution?: string
+  results?: string[]
+  technologies?: string[]
+}
+
+export interface TeamMember {
+  id: string
+  name: string
+  role: string
+  bio?: string
+}
+
+export interface JobOpening {
+  id: string
+  title: string
+  department: string
+  location: string
+  type: string
+  description?: string
+  requirements?: string[]
+}
+
+export interface BlogPost {
+  id: string
+  title: string
+  excerpt: string
+  date: string
+  category: string
+  readTime?: string
+  author?: string
+}
