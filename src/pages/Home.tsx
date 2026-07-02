@@ -5,15 +5,7 @@ import {
   ProductsPreview,
   ServicesPreview,
   TechExpertise,
-  WhyChooseUs,
-  BusinessProcess,
   Achievements,
-  Statistics,
-  PortfolioPreview,
-  Testimonials,
-  CareerPreview,
-  BlogPreview,
-  FAQ,
   CTA,
 } from '@/components/sections'
 
@@ -23,18 +15,10 @@ export default function Home() {
       <Hero />
       <TrustIndicators />
       <AboutPreview />
-      <ProductsPreview />
       <ServicesPreview />
+      <ProductsPreview />
       <TechExpertise />
-      <WhyChooseUs />
       <Achievements />
-      <Statistics />
-      <BusinessProcess />
-      <PortfolioPreview />
-      <Testimonials />
-      <CareerPreview />
-      <BlogPreview />
-      <FAQ />
       <CTA />
     </>
   )

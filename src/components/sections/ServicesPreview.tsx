@@ -6,7 +6,7 @@ import { services } from '@/data/services'
 
 export default function ServicesPreview() {
   return (
-    <Section className="bg-surface-50">
+    <Section className="bg-surface">
       <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
         <SectionTitle
           eyebrow="Services"

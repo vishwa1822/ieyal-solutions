@@ -25,12 +25,12 @@ type ButtonProps = ButtonAsButton | ButtonAsLink
 
 const variants: Record<Variant, string> = {
   primary:
-    'bg-accent text-surface font-semibold hover:bg-accent-400 shadow-[0_0_20px_rgba(14,165,233,0.25)] hover:shadow-[0_0_30px_rgba(14,165,233,0.35)]',
+    'bg-gradient-to-b from-[#8C1D40] to-[#A63A5B] text-white font-semibold border-none hover:from-[#6F1732] hover:to-[#8C1D40] hover:-translate-y-0.5 shadow-[0_12px_30px_rgba(140,29,64,0.15)] hover:shadow-[0_16px_36px_rgba(140,29,64,0.22)]',
   secondary:
-    'bg-surface-300 text-ink border border-border-strong hover:bg-surface-400 hover:border-accent/30',
+    'bg-white border border-[#8C1D40] text-[#8C1D40] hover:bg-[#F7F5F2] hover:border-[#C48B5A] hover:text-[#6F1732]',
   outline:
-    'border border-border-strong text-ink hover:bg-surface-200 hover:border-accent/40',
-  ghost: 'text-ink-secondary hover:text-ink hover:bg-surface-200',
+    'border border-border-strong text-ink hover:bg-surface-50',
+  ghost: 'text-[#8C1D40] hover:text-[#C48B5A] hover:bg-surface-50',
 }
 
 const sizes: Record<Size, string> = {
@@ -76,7 +76,7 @@ export default function Button({
   ...props
 }: ButtonProps) {
   const classes = cn(
-    'relative inline-flex items-center justify-center gap-2 rounded-xl font-medium transition-all duration-300 ease-premium overflow-hidden group',
+    'relative inline-flex items-center justify-center gap-2 rounded-xl font-medium transition-all duration-300 ease-premium overflow-hidden group hover:scale-[1.02] active:scale-[0.98]',
     variants[variant],
     sizes[size],
     className,

@@ -1,18 +1,27 @@
 import { motion } from 'framer-motion'
 import { ArrowRight, Play } from 'lucide-react'
-import { Section, Button, Badge } from '@/components/ui'
-import TechDashboard from '@/components/visuals/TechDashboard'
+import { Button, Badge, Container } from '@/components/ui'
+import ProductEcosystemShowcase from '@/components/visuals/ProductEcosystemShowcase'
 import AnimatedSection from '@/components/motion/AnimatedSection'
 import { company } from '@/data/company'
 import { fadeUp, staggerContainer, defaultTransition } from '@/lib/motion'
 
 export default function Hero() {
   return (
-    <Section className="relative overflow-hidden pb-16 pt-12 md:pb-24 md:pt-16" containerClassName="relative">
-      <div className="absolute inset-0 bg-grid-pattern bg-grid opacity-20" />
-      <div className="absolute left-1/2 top-0 h-[600px] w-[800px] -translate-x-1/2 bg-radial-glow" />
+    <section className="relative overflow-hidden pb-16 pt-12 md:pb-24 md:pt-16">
+      {/* 9-Layer Ambient Studio Backdrop Container */}
+      <div className="ambient-backdrop-container">
+        <div className="ambient-grain" />
+        <div className="ambient-layer-1" />
+        <div className="ambient-layer-2" />
+        <div className="ambient-layer-3" />
+        <div className="ambient-layer-left-bottom" />
+        <div className="ambient-layer-4" />
+        <div className="ambient-layer-6" />
+        <div className="ambient-layer-8" />
+      </div>
 
-      <div className="relative grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+      <Container className="relative z-20 grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
         <motion.div variants={staggerContainer} initial="hidden" animate="visible">
           <motion.div variants={fadeUp} transition={defaultTransition}>
             <Badge variant="accent">{company.tagline}</Badge>
@@ -21,11 +30,9 @@ export default function Hero() {
           <motion.h1
             variants={fadeUp}
             transition={{ ...defaultTransition, delay: 0.1 }}
-            className="mt-6 font-display text-display-md sm:text-display-lg text-balance"
+            className="mt-6 font-display text-display-md sm:text-display-lg text-balance text-ink"
           >
-            We build{' '}
-            <span className="text-gradient">enterprise software</span>{' '}
-            that scales with ambition
+            We build serious <span className="text-accent">Technology</span> for ambitious enterprises
           </motion.h1>
 
           <motion.p
@@ -33,8 +40,7 @@ export default function Hero() {
             transition={{ ...defaultTransition, delay: 0.2 }}
             className="mt-6 max-w-lg text-lg leading-relaxed text-ink-secondary"
           >
-            Ieyal Solutions engineers resilient platforms, cloud infrastructure, and product ecosystems
-            trusted by organizations that refuse to compromise on quality.
+            We engineer resilient platform ecosystems and enterprise-grade software trusted by organizations that refuse to compromise on quality.
           </motion.p>
 
           <motion.div
@@ -42,9 +48,14 @@ export default function Hero() {
             transition={{ ...defaultTransition, delay: 0.3 }}
             className="mt-10 flex flex-wrap items-center gap-4"
           >
-            <Button to="/contact" size="lg" magnetic>
+            <Button
+              to="/contact"
+              size="lg"
+              className="start-project-btn rounded-full px-8 py-3.5"
+              magnetic
+            >
               Start Your Project
-              <ArrowRight size={18} />
+              <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-1" />
             </Button>
             <Button to="/products" variant="outline" size="lg">
               <Play size={16} />
@@ -58,9 +69,9 @@ export default function Hero() {
             className="mt-12 flex items-center gap-8 border-t border-border pt-8"
           >
             {[
-              { value: '50+', label: 'Enterprise Clients' },
-              { value: '99.99%', label: 'System Uptime' },
-              { value: '6yr', label: 'Engineering Excellence' },
+              { value: '300+', label: 'Businesses Served' },
+              { value: '99.99%', label: 'Platform Uptime' },
+              { value: '6+ Years', label: 'Engineering Craft' },
             ].map((stat) => (
               <div key={stat.label}>
                 <div className="font-display text-xl font-bold text-ink">{stat.value}</div>
@@ -70,11 +81,10 @@ export default function Hero() {
           </motion.div>
         </motion.div>
 
-        <AnimatedSection delay={0.2} className="relative">
-          <div className="absolute -inset-4 rounded-3xl bg-accent/5 blur-2xl" />
-          <TechDashboard variant="analytics" className="relative shadow-elevated" />
+        <AnimatedSection delay={0.2} className="relative w-full">
+          <ProductEcosystemShowcase />
         </AnimatedSection>
-      </div>
-    </Section>
+      </Container>
+    </section>
   )
 }

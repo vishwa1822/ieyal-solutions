@@ -5,9 +5,8 @@ export const mainNavLinks: NavLink[] = [
   { label: 'About', path: '/about' },
   { label: 'Services', path: '/services' },
   { label: 'Products', path: '/products' },
-  { label: 'Portfolio', path: '/portfolio' },
-  { label: 'Careers', path: '/careers' },
-  { label: 'Blog', path: '/blog' },
+  { label: 'Technology', path: '/technology' },
+  { label: 'Achievements', path: '/achievements' },
   { label: 'Contact', path: '/contact' },
 ]
 

@@ -22,7 +22,7 @@ export default function PageHeader({ title, description, className, eyebrow }: P
               {eyebrow}
             </span>
           )}
-          <h1 className="font-display text-display-md md:text-display-lg text-balance max-w-4xl">{title}</h1>
+          <h1 className="font-display text-display-md md:text-display-lg text-balance max-w-4xl text-ink">{title}</h1>
           {description && (
             <p className="mt-5 max-w-2xl text-lg text-ink-secondary leading-relaxed">{description}</p>
           )}

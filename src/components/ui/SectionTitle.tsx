@@ -27,8 +27,8 @@ export default function SectionTitle({
       )}
       <h2
         className={cn(
-          'font-display text-display-sm md:text-[2.5rem] md:leading-[1.15] text-balance',
-          light ? 'text-ink' : 'text-ink',
+          'font-display text-display-sm md:text-[2.5rem] md:leading-[1.15] text-balance text-ink',
+          light ? '' : '',
         )}
       >
         {title}

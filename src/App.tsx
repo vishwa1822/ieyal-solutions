@@ -6,9 +6,8 @@ const Home = lazy(() => import('@/pages/Home'))
 const About = lazy(() => import('@/pages/About'))
 const Services = lazy(() => import('@/pages/Services'))
 const Products = lazy(() => import('@/pages/Products'))
-const Portfolio = lazy(() => import('@/pages/Portfolio'))
-const Careers = lazy(() => import('@/pages/Careers'))
-const Blog = lazy(() => import('@/pages/Blog'))
+const Technology = lazy(() => import('@/pages/Technology'))
+const Achievements = lazy(() => import('@/pages/Achievements'))
 const Contact = lazy(() => import('@/pages/Contact'))
 const Privacy = lazy(() => import('@/pages/Privacy'))
 const Terms = lazy(() => import('@/pages/Terms'))
@@ -31,9 +30,8 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/services" element={<Services />} />
           <Route path="/products" element={<Products />} />
-          <Route path="/portfolio" element={<Portfolio />} />
-          <Route path="/careers" element={<Careers />} />
-          <Route path="/blog" element={<Blog />} />
+          <Route path="/technology" element={<Technology />} />
+          <Route path="/achievements" element={<Achievements />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/privacy-policy" element={<Privacy />} />
           <Route path="/terms-and-conditions" element={<Terms />} />

@@ -32,7 +32,7 @@ export default function EcosystemHub({ className = '' }: { className?: string })
             x1="200" y1="200"
             x2={pos.x === '15%' ? 60 : pos.x === '85%' ? 340 : 200}
             y2={pos.y === '20%' ? 80 : pos.y === '80%' ? 320 : 200}
-            stroke="rgba(14,165,233,0.2)"
+            stroke="rgba(163,38,69,0.12)"
             strokeWidth="1"
             strokeDasharray="4 4"
             initial={{ pathLength: 0, opacity: 0 }}
@@ -45,8 +45,8 @@ export default function EcosystemHub({ className = '' }: { className?: string })
 
       {/* Center hub */}
       <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
-        <div className="flex h-20 w-20 items-center justify-center rounded-2xl border border-accent/30 bg-surface-200 shadow-glow">
-          <span className="font-display text-xs font-bold text-accent">IEYAL</span>
+        <div className="flex h-20 w-20 items-center justify-center rounded-2xl border border-accent/20 bg-surface-100 shadow-[0_8px_30px_rgba(166,30,59,0.08)]">
+          <span className="font-display text-xs font-bold tracking-widest text-accent">IEYAL</span>
         </div>
       </div>
 
@@ -64,8 +64,8 @@ export default function EcosystemHub({ className = '' }: { className?: string })
             viewport={{ once: true }}
             transition={{ delay: 0.2 + i * 0.1 }}
           >
-            <div className={`flex flex-col items-center gap-1.5 rounded-xl border px-3 py-2.5 ${product.isComingSoon ? 'border-border bg-surface-100/80' : 'border-accent/20 bg-surface-200'}`}>
-              <Icon size={18} className={product.isComingSoon ? 'text-ink-muted' : 'text-accent'} />
+            <div className={`flex flex-col items-center gap-1.5 rounded-xl border px-3.5 py-2.5 shadow-[0_4px_12px_rgba(15,23,42,0.02)] ${product.isComingSoon ? 'border-accent-secondary/20 bg-surface-100' : 'border-accent/20 bg-surface-100'}`}>
+              <Icon size={18} className={product.isComingSoon ? 'text-accent-secondary' : 'text-accent'} />
               <span className="text-[10px] font-medium text-ink-secondary whitespace-nowrap">{product.title}</span>
             </div>
           </motion.div>

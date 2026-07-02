@@ -24,19 +24,28 @@ export default function Navbar() {
   return (
     <header
       className={cn(
-        'sticky top-0 z-50 transition-all duration-300',
+        'sticky top-0 z-50 transition-all duration-300 bg-gradient-to-r from-[#8C1D40]/6 via-[#FCFBF8]/92 to-[#7562E0]/6 backdrop-blur-[32px] relative',
         scrolled
-          ? 'border-b border-border bg-surface/80 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.3)]'
-          : 'border-b border-transparent bg-transparent',
+          ? 'shadow-[0_4px_20px_rgba(23,32,51,0.02)]'
+          : 'shadow-[0_2px_10px_rgba(23,32,51,0.01)]',
       )}
     >
-      <Container className="flex h-[72px] items-center justify-between">
-        <RouterNavLink to="/" className="group flex items-center">
-          <img 
-            src="/assets/ieyal-logo.svg" 
-            alt="Ieyal Solutions" 
-            className="h-10 sm:h-12 w-auto transition-opacity group-hover:opacity-80"
+      {/* Bottom Gradient Border Line */}
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-[#8C1D40]/20 via-border/60 to-[#7562E0]/20" />
+
+      <Container className="relative z-10 flex h-[72px] items-center justify-between">
+        <RouterNavLink to="/" className="group flex items-center gap-3 md:gap-4">
+          <img
+            src="/assets/ieyallogo.png"
+            alt="Ieyal Solutions"
+            className="h-10 sm:h-11 w-auto transition-opacity group-hover:opacity-80"
           />
+          <div className="hidden md:flex items-center gap-3">
+            <div className="h-5 w-px bg-border" />
+            <span className="text-[10px] font-medium tracking-tight text-slate-500 max-w-[200px] leading-tight">
+              Empowering businesses with innovative technology solutions
+            </span>
+          </div>
         </RouterNavLink>
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Main navigation">
@@ -47,7 +56,7 @@ export default function Navbar() {
               className={({ isActive }) =>
                 cn(
                   'relative px-4 py-2 text-sm font-medium transition-colors',
-                  isActive ? 'text-ink' : 'text-ink-muted hover:text-ink-secondary',
+                  isActive ? 'text-accent' : 'text-slate-500 hover:text-accent',
                 )
               }
             >
@@ -68,7 +77,7 @@ export default function Navbar() {
         </nav>
 
         <div className="hidden lg:block">
-          <Button to="/contact" size="sm" magnetic>
+          <Button to="/contact" className="rounded-full px-6 py-2.5 text-xs font-semibold" size="sm" magnetic>
             Get in Touch
           </Button>
         </div>
@@ -108,7 +117,7 @@ export default function Navbar() {
                   {link.label}
                 </RouterNavLink>
               ))}
-              <Button to="/contact" size="sm" className="mt-2 w-fit" magnetic>
+              <Button to="/contact" size="sm" className="mt-2 w-fit rounded-full px-6 py-2.5 text-xs font-semibold" magnetic>
                 Get in Touch
               </Button>
             </Container>

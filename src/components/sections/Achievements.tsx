@@ -21,8 +21,8 @@ const timelineData = [
         <ul className="space-y-1.5 pl-2">
           <li className="relative pl-4 before:absolute before:left-0 before:top-2 before:h-1.5 before:w-1.5 before:rounded-full before:bg-accent text-ink-secondary">OwnChat</li>
           <li className="relative pl-4 before:absolute before:left-0 before:top-2 before:h-1.5 before:w-1.5 before:rounded-full before:bg-accent text-ink-secondary">OwnCart</li>
-          <li className="relative pl-4 before:absolute before:left-0 before:top-2 before:h-1.5 before:w-1.5 before:rounded-full before:border before:border-accent/50 text-ink-muted">OwnTask (Coming Soon)</li>
-          <li className="relative pl-4 before:absolute before:left-0 before:top-2 before:h-1.5 before:w-1.5 before:rounded-full before:border before:border-accent/50 text-ink-muted">OwnRewards (Coming Soon)</li>
+          <li className="relative pl-4 before:absolute before:left-0 before:top-2 before:h-1.5 before:w-1.5 before:rounded-full before:bg-accent-secondary text-ink-secondary">OwnTask (In Development)</li>
+          <li className="relative pl-4 before:absolute before:left-0 before:top-2 before:h-1.5 before:w-1.5 before:rounded-full before:bg-accent-secondary text-ink-secondary">OwnRewards (In Development)</li>
         </ul>
       </div>
     )
@@ -154,7 +154,7 @@ function TimelineItem({ item, index }: { item: typeof timelineData[0], index: nu
           className="relative group w-full max-w-lg"
         >
           <div className="absolute -inset-0.5 rounded-3xl bg-gradient-to-b from-accent/30 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100 blur-sm" />
-          <div className="relative surface-elevated rounded-3xl p-6 lg:p-8 transition-all duration-500 group-hover:-translate-y-2 group-hover:shadow-[0_20px_60px_-15px_rgba(14,165,233,0.15)] group-hover:border-accent/40">
+          <div className="relative surface-elevated rounded-3xl p-6 lg:p-8 transition-all duration-500 group-hover:-translate-y-2 group-hover:shadow-[0_20px_60px_-15px_rgba(166,30,59,0.06)] group-hover:border-accent/30">
             <div className="mb-4 flex items-center justify-between">
               <h3 className="font-display text-lg lg:text-xl font-bold text-ink transition-transform duration-300 group-hover:-translate-y-0.5">{item.title}</h3>
               <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-border bg-surface-50 text-ink-muted transition-all duration-300 group-hover:bg-accent/10 group-hover:text-accent group-hover:border-accent/40 group-hover:scale-110 group-hover:rotate-6 shadow-sm">
@@ -178,7 +178,7 @@ function TimelineItem({ item, index }: { item: typeof timelineData[0], index: nu
           initial={{ scale: 0, opacity: 0 }}
           animate={isInView ? { scale: 1, opacity: 1 } : { scale: 0, opacity: 0 }}
           transition={{ duration: 0.6, delay: 0.2, type: "spring", bounce: 0.4 }}
-          className="flex h-12 w-12 items-center justify-center rounded-full border-2 border-accent/40 bg-surface shadow-[0_0_30px_rgba(14,165,233,0.3)] z-20 group hover:border-accent hover:bg-surface-100 transition-colors"
+          className="flex h-12 w-12 items-center justify-center rounded-full border-2 border-accent/30 bg-surface shadow-[0_0_20px_rgba(166,30,59,0.08)] z-20 group hover:border-accent hover:bg-surface-100 transition-colors"
         >
           <div className="h-2 w-2 rounded-full bg-accent transition-transform duration-500 group-hover:scale-[2.5]" />
         </motion.div>
@@ -233,14 +233,7 @@ export default function Achievements() {
   const lineHeight = useTransform(scrollYProgress, [0, 1], ["0%", "100%"])
   
   return (
-    <Section className="relative overflow-hidden bg-surface-50/50 py-24 md:py-32" id="achievements">
-      {/* Background Effects */}
-      <div className="absolute inset-0 z-0 pointer-events-none">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(14,165,233,0.06),transparent)]" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_60%_at_50%_120%,rgba(14,165,233,0.05),transparent)]" />
-        <div className="absolute top-1/2 left-0 right-0 h-px bg-gradient-to-r from-transparent via-accent/10 to-transparent" />
-        <div className="absolute inset-0 bg-grid-pattern opacity-40 mix-blend-overlay" />
-      </div>
+    <Section className="relative overflow-hidden bg-surface-50 py-24 md:py-32" id="achievements">
 
       <Container className="relative z-10">
         <motion.div 
@@ -267,7 +260,7 @@ export default function Achievements() {
           <div className="hidden md:block absolute left-1/2 top-4 bottom-0 -translate-x-1/2 w-[2px] bg-border overflow-hidden rounded-full">
             <motion.div 
               className="absolute left-0 right-0 top-0 bg-gradient-to-b from-accent via-accent to-transparent w-full"
-              style={{ height: lineHeight, filter: "drop-shadow(0 0 8px rgba(14,165,233,0.5))" }}
+              style={{ height: lineHeight, filter: "drop-shadow(0 0 8px rgba(166,30,59,0.2))" }}
             />
           </div>
 
