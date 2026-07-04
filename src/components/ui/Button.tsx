@@ -25,7 +25,7 @@ type ButtonProps = ButtonAsButton | ButtonAsLink
 
 const variants: Record<Variant, string> = {
   primary:
-    'bg-gradient-to-b from-[#8C1D40] to-[#A63A5B] text-white font-semibold border-none hover:from-[#6F1732] hover:to-[#8C1D40] hover:-translate-y-0.5 shadow-[0_12px_30px_rgba(140,29,64,0.15)] hover:shadow-[0_16px_36px_rgba(140,29,64,0.22)]',
+    'bg-gradient-to-b from-[#8C1D40] to-[#A63A5B] text-white font-semibold border-none hover:from-[#6F1732] hover:to-[#8C1D40] hover:-translate-y-0.5 shadow-[0_4px_14px_0_rgba(0,0,0,0.08)] hover:shadow-[0_6px_20px_rgba(0,0,0,0.12)]',
   secondary:
     'bg-white border border-[#8C1D40] text-[#8C1D40] hover:bg-[#F7F5F2] hover:border-[#C48B5A] hover:text-[#6F1732]',
   outline:
