@@ -63,13 +63,18 @@ export interface ProductItem {
   targetAudience?: string
   roadmap?: string[]
   isComingSoon?: boolean
+  status?: 'Live' | 'Beta'
+  tagline?: string
+  cta?: string
+  ctaLink?: string
 }
 
 export interface StatItem {
   id: string
   label: string
-  value: number
+  value: number | string
   suffix?: string
+  prefix?: string
 }
 
 export interface TestimonialItem {
@@ -117,4 +122,30 @@ export interface BlogPost {
   category: string
   readTime?: string
   author?: string
+}
+
+export interface IndustryItem {
+  id: string
+  title: string
+  description: string
+  cta: string
+  ctaLink: string
+  iconName: string
+}
+
+export interface EcosystemStep {
+  id: string
+  stepNumber: number
+  product: string
+  title: string
+  explanation: string
+  outcome: string
+  iconName: string
+}
+
+export interface TechPillar {
+  id: string
+  title: string
+  description?: string
+  category: string
 }

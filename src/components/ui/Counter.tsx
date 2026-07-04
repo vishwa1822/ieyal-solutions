@@ -3,7 +3,7 @@ import { cn } from '@/lib/utils'
 import { useReducedMotion } from '@/hooks/useReducedMotion'
 
 interface CounterProps {
-  value: number
+  value: number | string
   suffix?: string
   prefix?: string
   duration?: number
@@ -11,12 +11,17 @@ interface CounterProps {
 }
 
 export default function Counter({ value, suffix = '', prefix = '', duration = 1400, className }: CounterProps) {
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState(typeof value === 'number' ? 0 : value)
   const ref = useRef<HTMLSpanElement>(null)
   const started = useRef(false)
   const reduced = useReducedMotion()
 
   useEffect(() => {
+    if (typeof value === 'string' || isNaN(Number(value))) {
+      setCount(value)
+      return
+    }
+
     if (reduced) {
       setCount(value)
       return

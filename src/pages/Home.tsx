@@ -1,25 +1,38 @@
 import {
   Hero,
   TrustIndicators,
-  AboutPreview,
-  ProductsPreview,
-  ServicesPreview,
-  TechExpertise,
-  Achievements,
-  CTA,
+  WhyIeyalExists,
+  EcosystemShowcaseSection,
+  ProductsSection,
+  EcosystemFlowSection,
+  IndustriesSection,
+  TechShowcaseSection,
+  MarketValidationSection,
+  LeadershipSection,
+  TestimonialsSection,
+  ResourcesSection,
+  FinalCTASection,
 } from '@/components/sections'
 
 export default function Home() {
   return (
     <>
+      {/* LOCKED SECTIONS — DO NOT TOUCH UNDER ANY CIRCUMSTANCES */}
       <Hero />
       <TrustIndicators />
-      <AboutPreview />
-      <ServicesPreview />
-      <ProductsPreview />
-      <TechExpertise />
-      <Achievements />
-      <CTA />
+
+      {/* RESTRUCTURED WORLD-CLASS ENTERPRISE SAAS HOMEPAGE (SECTIONS 3 - 13) */}
+      <WhyIeyalExists />
+      <EcosystemShowcaseSection />
+      <ProductsSection />
+      <EcosystemFlowSection />
+      <IndustriesSection />
+      <TechShowcaseSection />
+      <MarketValidationSection />
+      <LeadershipSection />
+      <TestimonialsSection />
+      <ResourcesSection />
+      <FinalCTASection />
     </>
   )
 }

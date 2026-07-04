@@ -1,8 +1,10 @@
 import { StatItem } from '@/types'
 
 export const stats: StatItem[] = [
-  { id: 'stat-1', label: 'Businesses Empowered', value: 300, suffix: '+' },
-  { id: 'stat-2', label: 'Core Platform Uptime', value: 99.99, suffix: '%' },
-  { id: 'stat-3', label: 'Team Members', value: 45, suffix: '+' },
-  { id: 'stat-4', label: 'Years of Engineering', value: 6, suffix: '+' },
+  { id: 'stat-grant', label: 'TANSEED 5.0 Grant Winner', value: '₹10L' },
+  { id: 'stat-dpiit', label: 'Recognized Startup', value: 'DPIIT' },
+  { id: 'stat-team', label: 'Full-Time Team Members', value: 22, suffix: '+' },
+  { id: 'stat-customers', label: 'Paying Customers', value: 200, suffix: '+' },
+  { id: 'stat-products', label: 'Products', value: 4, suffix: '+' },
+  { id: 'stat-global', label: 'Expanding to New Sectors & Geographies', value: 'Global' },
 ]
