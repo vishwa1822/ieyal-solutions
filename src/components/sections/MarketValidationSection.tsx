@@ -29,7 +29,7 @@ export default function MarketValidationSection() {
           <AnimatedSection>
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/5 border border-accent/15 text-accent font-mono text-xs md:text-sm mb-4">
               <Trophy size={14} className="text-accent" />
-              <span>Section 07 // Market Validation & Momentum</span>
+              <span>Market Validation & Momentum</span>
             </div>
 
             <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold text-ink tracking-tight leading-[1.08] text-balance">

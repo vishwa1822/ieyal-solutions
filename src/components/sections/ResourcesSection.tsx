@@ -28,7 +28,7 @@ export default function ResourcesSection() {
             <AnimatedSection>
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/5 border border-accent/15 text-accent font-mono text-xs md:text-sm mb-4">
                 <BookOpen size={14} className="text-accent" />
-                <span>Section 10 // Curated Knowledge Publication</span>
+                <span>Curated Knowledge Publication</span>
               </div>
 
               <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold text-ink tracking-tight leading-[1.08] text-balance">
@@ -41,7 +41,13 @@ export default function ResourcesSection() {
           </div>
 
           <AnimatedSection delay={0.1} className="shrink-0">
-            <Button to="/blog" variant="outline" size="lg" className="rounded-full font-semibold border-border-strong group-hover:border-accent group-hover:text-accent" magnetic>
+            <Button 
+              to="/blog" 
+              variant="outline" 
+              size="lg" 
+              className="rounded-full font-semibold border-transparent bg-white bg-clip-padding relative before:absolute before:-inset-[1.5px] before:-z-10 before:rounded-full before:bg-gradient-to-r before:from-[#FF007A] before:via-[#FF5E36] before:to-[#FF9F0A] hover:border-transparent hover:bg-slate-50 transition-all duration-300 shadow-sm group-hover:border-transparent group-hover:text-accent" 
+              magnetic
+            >
               <span>Explore All Publications</span>
               <ArrowRight size={18} />
             </Button>

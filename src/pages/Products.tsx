@@ -1,122 +1,56 @@
-import { Check, ArrowRight } from 'lucide-react'
-import { Section, PageHeader, Badge, Button } from '@/components/ui'
-import TechDashboard from '@/components/visuals/TechDashboard'
-import EcosystemHub from '@/components/visuals/EcosystemHub'
+import { Shield, Zap, Layers } from 'lucide-react'
+import { PageHeader, Section, Container } from '@/components/ui'
 import AnimatedSection from '@/components/motion/AnimatedSection'
-import { products } from '@/data/products'
-
-const dashboardVariants = ['chat', 'commerce', 'tasks', 'analytics'] as const
+import { ProductsSection, EcosystemFlowSection, ProductsSuiteAndTech, FAQ, FinalCTASection } from '@/components/sections'
 
 export default function Products() {
   return (
     <>
       <PageHeader
-        eyebrow="Product Ecosystem"
-        title="The Own Suite — interconnected platforms for modern business"
-        description="Four products. One unified data layer. Built to scale from startup to enterprise."
+        eyebrow="The iEYAL Product Ecosystem"
+        title="Bespoke automation engines built for high-concurrency enterprise scale"
+        description="Explore our integrated suite of SaaS products. From WhatsApp conversational commerce to POS automation and SLA dispatch tracking—engineered to work seamlessly together or as powerful standalone modules."
       />
 
-      {/* Ecosystem overview */}
-      <Section className="section-padding-sm">
-        <AnimatedSection>
-          <div className="rounded-3xl border border-border bg-surface-50 p-8 md:p-12">
-            <div className="grid items-center gap-12 lg:grid-cols-2">
-              <div>
-                <h2 className="font-display text-2xl font-bold text-ink md:text-3xl">One ecosystem. Infinite possibilities.</h2>
-                <p className="mt-4 text-ink-secondary leading-relaxed">
-                  Each Own product is powerful alone—but together, they create a seamless operational backbone.
-                  Shared authentication, unified analytics, and cross-platform workflows eliminate silos.
-                </p>
-                <div className="mt-6 flex flex-wrap gap-3">
-                  {['Shared Auth', 'Unified Analytics', 'Cross-Platform APIs', 'Single Dashboard'].map((f) => (
-                    <span key={f} className="rounded-full border border-accent/20 bg-accent/10 px-3 py-1 text-xs font-medium text-accent">{f}</span>
-                  ))}
-                </div>
+      {/* Act I: Establish — Ecosystem Context & Value Proposition */}
+      <Section ambient={true} className="py-16 md:py-20 border-b border-border">
+        <Container className="relative z-10">
+          <div className="max-w-4xl mx-auto text-center space-y-6">
+            <AnimatedSection>
+              <p className="text-lg md:text-xl text-ink-secondary leading-relaxed font-normal text-balance">
+                iEYAL Solutions is a founder-led precision engineering firm based in Thiruvarur, Tamil Nadu, building fault-tolerant, event-driven automation infrastructure. Our product ecosystem is designed to eliminate data silos and duct-taped integrations — every product shares the same core messaging engine, built on Meta-sanctioned WhatsApp Business API.
+              </p>
+            </AnimatedSection>
+            <AnimatedSection delay={0.1}>
+              <div className="flex flex-wrap items-center justify-center gap-6 pt-4 font-mono text-xs text-slate-500 uppercase tracking-wider">
+                <span className="flex items-center gap-2">
+                  <Shield size={14} className="text-emerald-600" />
+                  <span>Meta Business Partner</span>
+                </span>
+                <span className="flex items-center gap-2">
+                  <Zap size={14} className="text-amber-600" />
+                  <span>99.99% Uptime SLA</span>
+                </span>
+                <span className="flex items-center gap-2">
+                  <Layers size={14} className="text-accent" />
+                  <span>4 Integrated Products</span>
+                </span>
               </div>
-              <EcosystemHub />
-            </div>
+            </AnimatedSection>
           </div>
-        </AnimatedSection>
+        </Container>
       </Section>
 
-      {/* Individual products */}
-      <div>
-        {products.map((product, index) => {
-          const isEven = index % 2 === 0
-          const variant = dashboardVariants[index] ?? 'analytics'
-          return (
-            <Section
-              key={product.id}
-              className={index % 2 !== 0 ? 'bg-surface-50' : ''}
-              id={product.id}
-            >
-              <div className={`grid items-center gap-12 lg:grid-cols-2 ${!isEven ? '' : ''}`}>
-                <AnimatedSection className={!isEven ? 'lg:order-last' : ''}>
-                  <div className="flex items-center gap-3">
-                    <Badge>{product.category}</Badge>
-                    {product.isComingSoon && (
-                      <Badge variant="outline">Coming Soon</Badge>
-                    )}
-                  </div>
-                  <h2 className="mt-4 font-display text-3xl font-bold text-ink md:text-4xl">{product.title}</h2>
-                  <p className="mt-4 text-lg leading-relaxed text-ink-secondary">{product.overview}</p>
+      {/* Act II: Demonstrate — Interactive Bento Grid with Live Simulators */}
+      <ProductsSection />
 
-                  {product.features && (
-                    <ul className="mt-8 space-y-3">
-                      {product.features.map((feature, i) => (
-                        <li key={i} className="flex items-center gap-3 text-sm text-ink-secondary">
-                          <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent/10">
-                            <Check size={12} className="text-accent" />
-                          </span>
-                          {feature}
-                        </li>
-                      ))}
-                    </ul>
-                  )}
+      {/* Connected Pipeline & Deep Integration Architecture */}
+      <EcosystemFlowSection />
+      <ProductsSuiteAndTech />
 
-                  {product.benefits && (
-                    <div className="mt-8 grid gap-3 sm:grid-cols-3">
-                      {product.benefits.map((benefit, i) => (
-                        <div key={i} className="rounded-xl border border-border bg-surface-100 p-4">
-                          <p className="text-xs font-medium text-ink">{benefit}</p>
-                        </div>
-                      ))}
-                    </div>
-                  )}
-
-                  {product.targetAudience && (
-                    <p className="mt-6 text-sm text-ink-muted">
-                      <span className="font-medium text-ink-secondary">Built for:</span> {product.targetAudience}
-                    </p>
-                  )}
-
-                  <Button to="/contact" className="mt-8" magnetic>
-                    {product.isComingSoon ? 'Join Waitlist' : 'Request Demo'}
-                    <ArrowRight size={16} />
-                  </Button>
-                </AnimatedSection>
-
-                <AnimatedSection delay={0.15} className={!isEven ? 'lg:order-first' : ''}>
-                  <TechDashboard variant={variant} className="shadow-elevated" />
-                  {product.roadmap && (
-                    <div className="mt-4 rounded-xl border border-border bg-surface-100 p-5">
-                      <h4 className="text-xs font-semibold uppercase tracking-wider text-accent">Roadmap</h4>
-                      <ul className="mt-3 space-y-2">
-                        {product.roadmap.map((item, i) => (
-                          <li key={i} className="flex items-center gap-2 text-sm text-ink-muted">
-                            <span className="h-1 w-1 rounded-full bg-accent" />
-                            {item}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  )}
-                </AnimatedSection>
-              </div>
-            </Section>
-          )
-        })}
-      </div>
+      {/* Act III: Validate — FAQ & Canonical Conversion Monument */}
+      <FAQ />
+      <FinalCTASection />
     </>
   )
 }

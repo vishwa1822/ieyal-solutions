@@ -1,5 +1,7 @@
 import { NavLink } from '@/types'
 
+// FROZEN NAVIGATION ARCHITECTURE
+// Permanent structure: Home | Products | Solutions | Technology | Company | Resources | Pricing | Book Demo
 export const mainNavLinks: NavLink[] = [
   {
     label: 'Products',
@@ -56,7 +58,7 @@ export const mainNavLinks: NavLink[] = [
   },
   {
     label: 'Solutions',
-    path: '/services',
+    path: '/solutions',
     type: 'mega-solutions',
     sections: [
       {
@@ -65,21 +67,21 @@ export const mainNavLinks: NavLink[] = [
           {
             id: 'restaurants',
             label: 'Restaurants & Food',
-            path: '/services#restaurants',
+            path: '/solutions#restaurants',
             icon: 'Utensils',
             description: 'Take orders, manage loyalty, and automate customer chat — all on WhatsApp.',
           },
           {
             id: 'retail',
             label: 'Retail & D2C',
-            path: '/services#retail',
+            path: '/solutions#retail',
             icon: 'Store',
             description: 'Run campaigns, sell online, and reward repeat customers.',
           },
           {
             id: 'local-delivery',
             label: 'Local Delivery',
-            path: '/services#delivery',
+            path: '/solutions#delivery',
             icon: 'Truck',
             description: 'Manage orders, checkout, and delivery workflows on WhatsApp.',
           },
@@ -88,7 +90,7 @@ export const mainNavLinks: NavLink[] = [
     ],
     footerAction: {
       label: 'View All Solutions →',
-      path: '/services',
+      path: '/solutions',
     },
   },
   {
@@ -98,94 +100,107 @@ export const mainNavLinks: NavLink[] = [
   },
   {
     label: 'Company',
-    path: '/about',
+    path: '/company',
     type: 'dropdown',
     sections: [
       {
-        title: 'Company',
+        title: 'Company Architecture',
         items: [
           {
-            id: 'about-us',
-            label: 'About Us',
-            path: '/about',
+            id: 'mission',
+            label: 'Mission & Vision',
+            path: '/company#mission',
             icon: 'Building2',
-            description: 'Our mission, vision, and story.',
+            description: 'Why we exist and where we are going.',
           },
           {
-            id: 'culture',
-            label: 'Culture',
-            path: '/about#culture',
-            icon: 'HeartHandshake',
-            description: 'We don’t pitch culture, we practice it.',
+            id: 'journey',
+            label: 'Origin Journey',
+            path: '/company#journey',
+            icon: 'MapPin',
+            description: 'From Thiruvarur to Global Enterprise Cloud.',
           },
           {
             id: 'leadership',
             label: 'Leadership',
-            path: '/about#leadership',
+            path: '/company#leadership',
             icon: 'Users2',
             description: 'A founder-led team, hands-on every day.',
           },
           {
-            id: 'milestones',
-            label: 'Milestones',
-            path: '/about#milestones',
+            id: 'recognition',
+            label: 'Recognition',
+            path: '/company#recognition',
             icon: 'Trophy',
-            description: 'Market validation and momentum.',
+            description: 'TANSEED 5.0, DPIIT, and StartupTN validation.',
           },
           {
             id: 'careers',
             label: 'Careers',
-            path: '/about#careers',
+            path: '/company#careers',
             icon: 'Briefcase',
             description: 'Build the future of SMB software with us.',
           },
         ],
       },
     ],
+    footerAction: {
+      label: 'Explore Company Overview →',
+      path: '/company',
+    },
   },
   {
     label: 'Resources',
-    path: '/achievements',
+    path: '/resources',
     type: 'dropdown',
     sections: [
       {
-        title: 'Resources',
+        title: 'Knowledge Hub',
         items: [
           {
-            id: 'blog',
-            label: 'Blog',
-            path: '/achievements#blog',
+            id: 'articles',
+            label: 'Featured Articles',
+            path: '/resources#articles',
             icon: 'BookOpen',
-            description: 'Practical guides, product updates, and SMB stories.',
+            description: 'Architectural guides and technical breakdowns.',
           },
           {
             id: 'case-studies',
             label: 'Case Studies',
-            path: '/achievements#case-studies',
+            path: '/resources#case-studies',
             icon: 'FileText',
-            description: 'Real businesses, real results with iEYAL.',
+            description: 'Documented SMB deployments and verified metrics.',
           },
           {
-            id: 'press-kit',
-            label: 'Press Kit',
-            path: '/achievements#press-kit',
+            id: 'news',
+            label: 'Company News',
+            path: '/resources#news',
             icon: 'Newspaper',
-            description: 'Everything press and partners need.',
+            description: 'Announcements, product updates, and press releases.',
           },
           {
-            id: 'help-center',
-            label: 'Help Center',
-            path: '/achievements#help-center',
-            icon: 'HelpCircle',
-            description: 'Guides, FAQs, and troubleshooting.',
+            id: 'downloads',
+            label: 'Downloads & Media',
+            path: '/resources#downloads',
+            icon: 'Download',
+            description: 'Media kit, brand assets, and technical documentation.',
           },
         ],
       },
     ],
+    footerAction: {
+      label: 'Explore All Resources →',
+      path: '/resources',
+    },
   },
   {
     label: 'Pricing',
-    path: '/contact',
+    path: '/pricing',
+    type: 'link',
+  },
+  {
+    label: 'Book Demo',
+    path: '/book-demo',
     type: 'link',
   },
 ]

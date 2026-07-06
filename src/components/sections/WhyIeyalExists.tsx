@@ -5,21 +5,7 @@ import AnimatedSection from '@/components/motion/AnimatedSection'
 
 export default function WhyIeyalExists() {
   return (
-    <Section className="py-28 md:py-36 bg-[#FCFBF8] relative overflow-hidden border-b border-border select-none" id="origin">
-      {/* Subtle architectural grid mesh background */}
-      <div 
-        className="absolute inset-0 pointer-events-none opacity-[0.03]"
-        style={{
-          backgroundImage: 'linear-gradient(to right, #8C1D40 1px, transparent 1px), linear-gradient(to bottom, #8C1D40 1px, transparent 1px)',
-          backgroundSize: '48px 48px',
-        }}
-      />
-      
-      {/* Ambient radial lighting */}
-      <div className="absolute top-1/4 right-10 w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(140,29,64,0.04)_0%,transparent_70%)] blur-3xl pointer-events-none" />
-      <div className="absolute bottom-10 left-10 w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(117,98,228,0.03)_0%,transparent_70%)] blur-3xl pointer-events-none" />
-
-      <Container className="relative z-10">
+    <Section ambient={true} className="py-28 md:py-36 border-b border-border select-none" id="origin">      <Container className="relative z-10">
         
         {/* ASYMMETRIC EDITORIAL LAYOUT */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
@@ -30,7 +16,7 @@ export default function WhyIeyalExists() {
             <AnimatedSection>
               <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-surface-200 border border-border text-ink-secondary font-mono text-xs tracking-wider uppercase mb-3 shadow-2sm">
                 <span className="w-1.5 h-1.5 rounded-full bg-accent animate-pulse" />
-                <span>Section 01 // Our Origin & Standard</span>
+                <span>Our Origin & Standard</span>
               </div>
 
               <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold text-ink tracking-tight leading-[1.08] text-balance">

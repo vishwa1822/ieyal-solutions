@@ -26,9 +26,7 @@ export default function ProductsSection() {
   }
 
   return (
-    <Section className="py-28 md:py-36 bg-[#FCFBF8] relative overflow-hidden border-b border-border select-none" id="products">
-      {/* Background radial lighting */}
-      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[500px] bg-[radial-gradient(circle,rgba(140,29,64,0.035)_0%,transparent_70%)] blur-3xl pointer-events-none" />
+    <Section ambient={true} className="py-28 md:py-36 border-b border-border select-none" id="products">
 
       <Container className="relative z-10">
         
@@ -37,7 +35,7 @@ export default function ProductsSection() {
           <AnimatedSection>
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/5 border border-accent/15 text-accent font-mono text-xs md:text-sm mb-4">
               <Sparkles size={14} className="text-accent" />
-              <span>Section 03 // The 4-Product Suite</span>
+              <span>The 4-Product Suite</span>
             </div>
 
             <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold text-ink tracking-tight leading-[1.08] text-balance">

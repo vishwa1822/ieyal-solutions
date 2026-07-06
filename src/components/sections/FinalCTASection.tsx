@@ -8,11 +8,11 @@ export default function FinalCTASection() {
       <Container className="relative z-10">
         
         {/* SCULPTURAL CONVERSION MONUMENT */}
-        <AnimatedSection className="relative rounded-[3rem] bg-gradient-to-br from-[#8C1D40] via-[#7562E0] to-[#141B34] text-white p-10 sm:p-16 md:p-20 shadow-2xl border border-white/20 overflow-hidden">
+        <AnimatedSection className="relative rounded-[3rem] bg-gradient-to-br from-[#141B34] via-[#1E2955] to-[#2D1B69] text-white p-10 sm:p-16 md:p-20 shadow-2xl border border-white/10 overflow-hidden">
           
           {/* Architectural Background Glows & Mesh */}
-          <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(255,255,255,0.15)_0%,transparent_70%)] blur-3xl pointer-events-none" />
-          <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(0,0,0,0.3)_0%,transparent_70%)] blur-3xl pointer-events-none" />
+          <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(117,98,228,0.15)_0%,transparent_70%)] blur-3xl pointer-events-none" />
+          <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(20,27,52,0.4)_0%,transparent_70%)] blur-3xl pointer-events-none" />
           
           <div 
             className="absolute inset-0 pointer-events-none opacity-10"
@@ -27,11 +27,11 @@ export default function FinalCTASection() {
             {/* Top Indicator */}
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-white font-mono text-xs sm:text-sm backdrop-blur-md shadow-sm">
               <Sparkles size={15} className="text-amber-300 animate-pulse" />
-              <span>Section 11 // Enterprise Onboarding</span>
+              <span>Enterprise Onboarding</span>
             </div>
 
             {/* Monumental Headline */}
-            <h2 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.06] text-balance">
+            <h2 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.06] text-balance text-white">
               Ready to Upgrade Your <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-amber-200 to-rose-200">
                 Customer Architecture?

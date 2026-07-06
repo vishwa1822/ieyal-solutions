@@ -26,7 +26,7 @@ export default function TestimonialsSection() {
           <AnimatedSection>
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/5 border border-accent/15 text-accent font-mono text-xs md:text-sm mb-4">
               <Sparkles size={14} className="text-accent" />
-              <span>Section 09 // Verified Customer Outcomes</span>
+              <span>Verified Customer Outcomes</span>
             </div>
 
             <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold text-ink tracking-tight leading-[1.08] text-balance">

@@ -17,7 +17,7 @@ export default function About() {
       />
 
       {/* Story — editorial split */}
-      <Section>
+      <Section ambient={true}>
         <div className="grid items-center gap-16 lg:grid-cols-2">
           <AnimatedSection>
             <SectionTitle
@@ -59,7 +59,7 @@ export default function About() {
       </Section>
 
       {/* Values — bento grid */}
-      <Section>
+      <Section ambient={true}>
         <SectionTitle eyebrow="Our Values" title="The principles that guide every decision" align="center" />
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {company.coreValues.map((value, idx) => {
@@ -80,7 +80,7 @@ export default function About() {
       </Section>
 
       {/* Journey Timeline */}
-      <Section className="bg-surface-50">
+      <Section ambient={true}>
         <div className="grid gap-12 lg:grid-cols-2">
           <SectionTitle
             eyebrow="Our Journey"
@@ -100,7 +100,7 @@ export default function About() {
       </Section>
 
       {/* Culture */}
-      <Section>
+      <Section ambient={true}>
         <SectionTitle eyebrow="Culture" title="How we work, learn, and grow together" align="center" />
         <div className="grid gap-6 md:grid-cols-3">
           {[
@@ -120,7 +120,7 @@ export default function About() {
       </Section>
 
       {/* Leadership */}
-      <Section className="bg-surface-50">
+      <Section ambient={true}>
         <SectionTitle eyebrow="Leadership" title="The team driving Ieyal forward" align="center" />
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {teamMembers.map((member, i) => (
@@ -140,7 +140,7 @@ export default function About() {
       </Section>
 
       {/* Technology & Future */}
-      <Section>
+      <Section ambient={true}>
         <div className="grid items-center gap-12 lg:grid-cols-2">
           <AnimatedSection>
             <SectionTitle
@@ -162,7 +162,7 @@ export default function About() {
       </Section>
 
       {/* CTA */}
-      <Section className="section-padding-sm">
+      <Section ambient={true} className="section-padding-sm">
         <AnimatedSection>
           <div className="rounded-2xl border border-border bg-surface-100 p-10 text-center md:p-16">
             <h2 className="font-display text-2xl font-bold text-ink md:text-3xl">Ready to join our journey?</h2>

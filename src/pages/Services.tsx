@@ -23,7 +23,7 @@ export default function Services() {
           const variant = dashboardVariants[index] ?? 'analytics'
 
           return (
-            <Section key={service.id} className={isEven ? '' : 'bg-surface-50'} id={service.id}>
+            <Section ambient={true} key={service.id} id={service.id}>
               <div className="grid items-center gap-12 lg:grid-cols-2">
                 <AnimatedSection className={!isEven ? 'lg:order-last' : ''}>
                   <div className="flex items-center gap-4">

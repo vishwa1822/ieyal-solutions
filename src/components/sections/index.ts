@@ -15,7 +15,7 @@ export { default as BlogPreview } from './BlogPreview'
 export { default as FAQ } from './FAQ'
 export { default as CTA } from './CTA'
 
-// New World-Class Homepage SaaS Sections (Sections 3 - 13)
+// Legacy Homepage Sections (Kept for compatibility)
 export { default as WhyIeyalExists } from './WhyIeyalExists'
 export { default as EcosystemShowcaseSection } from './EcosystemShowcaseSection'
 export { default as ProductsSection } from './ProductsSection'
@@ -27,3 +27,9 @@ export { default as LeadershipSection } from './LeadershipSection'
 export { default as TestimonialsSection } from './TestimonialsSection'
 export { default as ResourcesSection } from './ResourcesSection'
 export { default as FinalCTASection } from './FinalCTASection'
+
+// Optimized 6-Section Enterprise SaaS Masterpieces
+export { default as VisionAndEcosystem } from './VisionAndEcosystem'
+export { default as ProductsSuiteAndTech } from './ProductsSuiteAndTech'
+export { default as CredibilityShowcase } from './CredibilityShowcase'
+export { default as CompactResourcesSection } from './CompactResourcesSection'

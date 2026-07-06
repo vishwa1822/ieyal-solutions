@@ -73,37 +73,26 @@ export default function EcosystemShowcaseSection() {
   const activeNode = productNodes.find((n) => n.id === activeNodeId) || productNodes[0]
 
   return (
-    <Section className="py-28 md:py-36 bg-[#141B34] text-white relative overflow-hidden select-none border-b border-white/10" id="ecosystem">
-      {/* Architectural Blueprint Grid & Glow */}
-      <div 
-        className="absolute inset-0 pointer-events-none opacity-10"
-        style={{
-          backgroundImage: 'linear-gradient(to right, rgba(255,255,255,0.1) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.1) 1px, transparent 1px)',
-          backgroundSize: '48px 48px',
-        }}
-      />
-      
-      <div className="absolute top-1/2 left-10 -translate-y-1/2 w-[600px] h-[600px] bg-[radial-gradient(ellipse_at_center,rgba(140,29,64,0.25),transparent_70%)] blur-[120px] pointer-events-none" />
-      <div className="absolute bottom-10 right-10 w-[500px] h-[500px] bg-[radial-gradient(ellipse_at_center,rgba(117,98,228,0.2),transparent_70%)] blur-[120px] pointer-events-none" />
+    <Section ambient={true} className="py-28 md:py-36 select-none border-b border-border" id="ecosystem">
 
       <Container className="relative z-10">
         
         {/* Section Header */}
         <div className="max-w-3xl mb-16 md:mb-20">
           <AnimatedSection>
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-accent-400 font-mono text-xs md:text-sm mb-4 backdrop-blur-md">
-              <Layers size={14} className="text-accent-400" />
-              <span>Section 02 // Integrated Ecosystem</span>
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/10 border border-accent/20 text-accent font-mono text-xs md:text-sm mb-4 backdrop-blur-md">
+              <Layers size={14} className="text-accent" />
+              <span>Integrated Ecosystem</span>
             </div>
 
-            <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-balance">
+            <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-balance text-ink">
               Four Specialized Products. <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-slate-200 to-accent-400">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#8C1D40] via-[#7562E0] to-[#C48B5A]">
                 One Connected Ecosystem.
               </span>
             </h2>
 
-            <p className="mt-5 text-slate-300 text-lg sm:text-xl font-normal leading-relaxed text-balance">
+            <p className="mt-5 text-ink-secondary text-lg sm:text-xl font-normal leading-relaxed text-balance">
               No more data silos or duct-taped integrations. Every iEYAL product is architected from scratch on the same core messaging engine.
             </p>
           </AnimatedSection>
@@ -115,11 +104,11 @@ export default function EcosystemShowcaseSection() {
           {/* LEFT COLUMN: Core Engine Monitor & Inspection Panel (5 Columns) */}
           <div className="lg:col-span-5 space-y-6 sticky top-28">
             <AnimatedSection>
-              <div className="rounded-3xl bg-slate-900/90 backdrop-blur-2xl border border-white/15 p-6 md:p-8 shadow-2xl relative overflow-hidden">
+              <div className="rounded-3xl bg-white/95 backdrop-blur-2xl border border-border-strong p-6 md:p-8 shadow-elevated relative overflow-hidden">
                 
                 {/* Top Status Bar */}
-                <div className="flex items-center justify-between pb-4 mb-6 border-b border-white/10 font-mono text-xs text-slate-400">
-                  <div className="flex items-center gap-2 text-emerald-400 font-bold">
+                <div className="flex items-center justify-between pb-4 mb-6 border-b border-border font-mono text-xs text-slate-500">
+                  <div className="flex items-center gap-2 text-emerald-600 font-bold">
                     <Activity size={15} className="animate-pulse" />
                     <span>ENGINE_CORE // ONLINE</span>
                   </div>
@@ -143,7 +132,7 @@ export default function EcosystemShowcaseSection() {
                         </div>
                         <div>
                           <div className="flex items-center gap-2.5">
-                            <h3 className="font-display text-2xl font-bold text-white tracking-tight">{activeNode.name}</h3>
+                            <h3 className="font-display text-2xl font-bold text-ink tracking-tight">{activeNode.name}</h3>
                             <span className={`text-[10px] font-bold px-2.5 py-0.5 rounded-full uppercase border ${
                               activeNode.status === 'Live' 
                                 ? 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40' 
@@ -152,29 +141,29 @@ export default function EcosystemShowcaseSection() {
                               {activeNode.status}
                             </span>
                           </div>
-                          <div className="text-xs font-mono text-accent-400 mt-0.5">{activeNode.role}</div>
+                          <div className="text-xs font-mono text-accent mt-0.5">{activeNode.role}</div>
                         </div>
                       </div>
                     </div>
 
-                    <p className="text-sm sm:text-base text-slate-300 leading-relaxed font-normal">
+                    <p className="text-sm sm:text-base text-ink-secondary leading-relaxed font-normal">
                       {activeNode.description}
                     </p>
 
                     {/* Live Metric Display */}
-                    <div className="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-between">
+                    <div className="p-4 rounded-2xl bg-surface-100 border border-border flex items-center justify-between">
                       <div>
-                        <div className="text-xs font-mono text-slate-400 uppercase tracking-wider">{activeNode.metricLabel}</div>
-                        <div className="font-display text-3xl font-extrabold text-white mt-1">{activeNode.metric}</div>
+                        <div className="text-xs font-mono text-slate-500 uppercase tracking-wider">{activeNode.metricLabel}</div>
+                        <div className="font-display text-3xl font-extrabold text-ink mt-1">{activeNode.metric}</div>
                       </div>
-                      <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-accent-400">
+                      <div className="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center text-accent">
                         <Zap size={20} />
                       </div>
                     </div>
 
                     {/* Telemetry Output */}
-                    <div className="p-3 rounded-xl bg-black/40 border border-white/10 font-mono text-[11px] text-slate-400 flex items-center gap-2">
-                      <Terminal size={14} className="text-accent-400 shrink-0" />
+                    <div className="p-3 rounded-xl bg-slate-100 border border-border font-mono text-[11px] text-slate-500 flex items-center gap-2">
+                      <Terminal size={14} className="text-accent shrink-0" />
                       <span className="truncate">{activeNode.telemetry}</span>
                     </div>
 
@@ -195,9 +184,9 @@ export default function EcosystemShowcaseSection() {
                 </AnimatePresence>
 
                 {/* Bottom Architectural Note */}
-                <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
+                <div className="mt-6 pt-4 border-t border-border flex items-center justify-between text-xs text-slate-500">
                   <span className="flex items-center gap-1.5">
-                    <Shield size={14} className="text-emerald-400" />
+                    <Shield size={14} className="text-emerald-600" />
                     <span>Meta Sanctioned API</span>
                   </span>
                   <span className="font-mono">PORT_443_SECURE</span>
@@ -227,8 +216,8 @@ export default function EcosystemShowcaseSection() {
                     transition={{ duration: 0.2 }}
                     className={`h-full cursor-pointer rounded-3xl p-6 md:p-8 transition-all duration-300 flex flex-col justify-between border ${
                       isSelected
-                        ? 'bg-gradient-to-br from-slate-800 to-slate-900 border-accent-400 shadow-[0_0_30px_rgba(140,29,64,0.3)] ring-1 ring-accent-400/50 scale-[1.02]'
-                        : 'bg-slate-900/60 hover:bg-slate-900/90 border-white/10 hover:border-white/25 shadow-card'
+                        ? 'bg-white border-accent shadow-elevated ring-1 ring-accent/30 scale-[1.02]'
+                        : 'bg-white/80 hover:bg-white border-border hover:border-border-strong shadow-card'
                     }`}
                   >
                     <div>
@@ -247,25 +236,25 @@ export default function EcosystemShowcaseSection() {
                       </div>
 
                       {/* Title & Role */}
-                      <div className="text-xs font-mono text-accent-400 uppercase tracking-wider mb-1">
+                      <div className="text-xs font-mono text-accent uppercase tracking-wider mb-1">
                         {node.role}
                       </div>
-                      <h3 className="font-display text-2xl font-bold text-white mb-3">
+                      <h3 className="font-display text-2xl font-bold text-ink mb-3">
                         {node.name}
                       </h3>
 
-                      <p className="text-sm text-slate-300 leading-relaxed font-normal mb-6">
+                      <p className="text-sm text-ink-secondary leading-relaxed font-normal mb-6">
                         {node.description}
                       </p>
                     </div>
 
                     {/* Node Footer Indicator */}
-                    <div className="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-mono">
-                      <span className="text-slate-400 flex items-center gap-1.5">
-                        <CheckCircle2 size={14} className={isSelected ? 'text-accent-400' : 'text-slate-500'} />
+                    <div className="pt-4 border-t border-border flex items-center justify-between text-xs font-mono">
+                      <span className="text-slate-500 flex items-center gap-1.5">
+                        <CheckCircle2 size={14} className={isSelected ? 'text-accent' : 'text-slate-400'} />
                         <span>{node.metricLabel.split(' ')[0]} Verified</span>
                       </span>
-                      <span className={`font-bold ${isSelected ? 'text-white' : 'text-slate-400'}`}>
+                      <span className={`font-bold ${isSelected ? 'text-ink' : 'text-slate-500'}`}>
                         {node.metric}
                       </span>
                     </div>

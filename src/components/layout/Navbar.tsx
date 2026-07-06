@@ -80,7 +80,7 @@ export default function Navbar() {
 
         {/* Desktop Navigation Tier */}
         <nav className="hidden items-center gap-3 lg:gap-4 xl:gap-5 lg:flex" aria-label="Main navigation">
-          {mainNavLinks.map((link) => {
+          {mainNavLinks.filter(l => l.label !== 'Book Demo').map((link) => {
             const hasDropdown = Boolean(link.sections && link.sections.length > 0)
             const isOpen = activeHoverLink === link.label
 
@@ -92,30 +92,33 @@ export default function Navbar() {
                 onMouseLeave={() => hasDropdown && handleMouseLeave()}
               >
                 {hasDropdown ? (
-                  <button
-                    onClick={() => setActiveHoverLink(isOpen ? null : link.label)}
-                    aria-expanded={isOpen}
-                    className={cn(
+                  <RouterNavLink
+                    to={link.path}
+                    className={({ isActive }) => cn(
                       'group relative flex items-center gap-1.5 px-3 py-2 text-[15px] font-extrabold tracking-tight transition-colors duration-200 bg-transparent border-none shadow-none rounded-none',
-                      isOpen
+                      isOpen || isActive
                         ? 'text-accent'
                         : 'text-slate-950 hover:text-accent'
                     )}
                   >
-                    <span>{link.label}</span>
-                    <ChevronDown
-                      className={cn(
-                        'h-3.5 w-3.5 transition-transform duration-300 text-slate-500 group-hover:text-accent',
-                        isOpen && 'rotate-180 text-accent'
-                      )}
-                    />
-                    <span
-                      className={cn(
-                        'absolute inset-x-3 -bottom-0.5 h-[2px] bg-accent transition-transform duration-250 ease-out scale-x-0 group-hover:scale-x-100 rounded-none',
-                        isOpen && 'scale-x-100'
-                      )}
-                    />
-                  </button>
+                    {({ isActive }) => (
+                      <>
+                        <span>{link.label}</span>
+                        <ChevronDown
+                          className={cn(
+                            'h-3.5 w-3.5 transition-transform duration-300 text-slate-500 group-hover:text-accent',
+                            isOpen && 'rotate-180 text-accent'
+                          )}
+                        />
+                        <span
+                          className={cn(
+                            'absolute inset-x-3 -bottom-0.5 h-[2px] bg-accent transition-transform duration-250 ease-out scale-x-0 group-hover:scale-x-100 rounded-none',
+                            (isOpen || isActive) && 'scale-x-100'
+                          )}
+                        />
+                      </>
+                    )}
+                  </RouterNavLink>
                 ) : (
                   <RouterNavLink
                     to={link.path}
@@ -159,7 +162,7 @@ export default function Navbar() {
         {/* High-Intent Primary CTA Anchor */}
         <div className="hidden lg:block">
           <Button
-            to="/contact"
+            to="/book-demo"
             className="rounded-full px-6 py-2.5 text-xs font-semibold shadow-[0_4px_14px_0_rgba(0,0,0,0.08)] hover:shadow-[0_6px_20px_rgba(0,0,0,0.12)] hover:scale-[1.03] transition-all duration-300 group"
             size="sm"
             magnetic
@@ -204,7 +207,7 @@ export default function Navbar() {
                     transition={{ duration: 0.2 }}
                     className="flex flex-col gap-2"
                   >
-                    {mainNavLinks.map((link) => {
+                    {mainNavLinks.filter(l => l.label !== 'Book Demo').map((link) => {
                       const hasSections = Boolean(link.sections && link.sections.length > 0)
 
                       return hasSections ? (
@@ -322,7 +325,7 @@ export default function Navbar() {
             {/* Persistent Mobile Bottom Action Bar */}
             <div className="absolute bottom-0 left-0 right-0 border-t border-border bg-surface-50/95 p-4 backdrop-blur-xl dark:bg-slate-950/95">
               <Button
-                to="/contact"
+                to="/book-demo"
                 size="sm"
                 className="w-full justify-center rounded-full px-6 py-2.5 text-xs font-semibold shadow-[0_4px_14px_0_rgba(0,0,0,0.08)] hover:shadow-[0_6px_20px_rgba(0,0,0,0.12)] transition-all duration-300 group"
                 magnetic
